@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/soulteary/china-university-icon#readme",
   "devDependencies": {
-    "svgo": "^3.0.2"
+    "svgo": "4.1.0"
   }
 }
